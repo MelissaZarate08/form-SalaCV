@@ -1,0 +1,30 @@
+:root {
+  /* Tonalidades ECOSUR para el panel izquierdo */
+  --color-green-dark: #005a38;
+  --color-green-main: #008754;
+  --color-green-mid: #2b9e6f;
+  --color-green-light: #72caa1;
+  --color-green-soft: #a8e2c7;
+  
+  /* Acentos y Botones */
+  --color-accent-green: #38c172;
+  --color-accent-green-hover: #2d9d5d;
+  --color-ecosur-bronze: #b66218;
+
+  /* Formulario y Superficie */
+  --color-bg-page: #eaf2ed;
+  --color-surface: #ffffff;
+  --color-text-title: #1a2d23;
+  --color-text-body: #4a5d52;
+  --color-text-muted: #88998e;
+  --color-input-bg: #f5f8f6;
+  --color-input-border: #d8e3dc;
+
+  /* Radios y Sombras */
+  --radius-card: 16px;
+  --radius-input: 8px;
+  --radius-pill: 50px;
+  --shadow-main: 0 20px 40px rgba(0, 90, 56, 0.12);
+
+  --font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}

@@ -1,0 +1,163 @@
+@import "../../../../assets/css/variables.css";
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.form-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-text-title);
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-input,
+.form-textarea {@import "../../../../assets/css/variables.css";
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.form-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-text-title);
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-input,
+.form-textarea,
+.form-select {
+  width: 100%;
+  padding: 9px 12px;
+  font-family: var(--font-family);
+  font-size: 0.85rem;
+  color: var(--color-text-title);
+  background-color: var(--color-input-bg);
+  border: 1.5px solid var(--color-input-border);
+  border-radius: var(--radius-input);
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.form-select {
+  cursor: pointer;
+}
+
+.form-input:focus,
+.form-textarea:focus,
+.form-select:focus {
+  background-color: var(--color-surface);
+  border-color: var(--color-green-main);
+  box-shadow: 0 0 0 3px rgba(0, 135, 84, 0.15);
+}
+
+.checkbox-group {
+  display: flex;
+  gap: 14px;
+  margin-top: 2px;
+}
+
+.form-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: var(--color-text-body);
+  cursor: pointer;
+}
+
+.form-checkbox input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  accent-color: var(--color-green-main);
+  cursor: pointer;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background-color: var(--color-accent-green);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius-pill);
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(56, 193, 114, 0.35);
+  transition: all 0.2s ease;
+}
+
+.btn-submit:hover {
+  background-color: var(--color-accent-green-hover);
+  transform: translateY(-1px);
+}
+  width: 100%;
+  padding: 9px 12px;
+  font-family: var(--font-family);
+  font-size: 0.85rem;
+  color: var(--color-text-title);
+  background-color: var(--color-input-bg);
+  border: 1.5px solid var(--color-input-border);
+  border-radius: var(--radius-input);
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  background-color: var(--color-surface);
+  border-color: var(--color-green-main);
+  box-shadow: 0 0 0 3px rgba(0, 135, 84, 0.15);
+}
+
+.checkbox-group {
+  display: flex;
+  gap: 14px;
+  margin-top: 2px;
+}
+
+.form-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: var(--color-text-body);
+  cursor: pointer;
+}
+
+.form-checkbox input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  accent-color: var(--color-green-main);
+  cursor: pointer;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background-color: var(--color-accent-green);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius-pill);
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(56, 193, 114, 0.35);
+  transition: all 0.2s ease;
+}
+
+.btn-submit:hover {
+  background-color: var(--color-accent-green-hover);
+  transform: translateY(-1px);
+}

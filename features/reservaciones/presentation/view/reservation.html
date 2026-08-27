@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserva de Sala - ECOSUR</title>
+  <link rel="stylesheet" href="./reservation.css">
+</head>
+<body>
+
+  <main class="card-container">
+    
+    <!-- Panel Izquierdo -->
+    <aside class="left-panel">
+      <div class="panel-top">
+        <div class="status-icon-circle">
+          <svg viewBox="0 0 24 24">
+            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+          </svg>
+        </div>
+        <h3 class="panel-title">Finalidad del Formulario</h3>
+        <p class="panel-description">
+          Este sistema registra el apartado de la Sala de Videoconferencia. La información ingresada sincroniza el calendario central y permite preparar el espacio de manera previa a su reunión.
+        </p>
+      </div>
+
+      <!-- Logo de ECOSUR en blanco -->
+      <div class="panel-bottom">
+        <img src="../../../../assets/img/ECOSUR.png" alt="Logo ECOSUR" class="ecosur-logo-img">
+      </div>
+    </aside>
+
+    <!-- Panel Derecho (Formulario) -->
+    <section class="right-panel">
+      <header class="form-header">
+        <h2 class="form-title">Reservar la Sala</h2>
+        <p class="form-subtitle">Ingresa los datos para agendar la sesión</p>
+      </header>
+
+      <form action="#" method="POST">
+        
+        <div class="form-group">
+          <label class="form-label" for="applicant_name">Solicitante</label>
+          <input type="text" id="applicant_name" class="form-input" placeholder="Nombre completo" required>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label class="form-label" for="department">Departamento</label>
+            <input type="text" id="department" class="form-input" placeholder="Área" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">Correo Institucional</label>
+            <input type="email" id="email" class="form-input" placeholder="correo@ecosur.mx" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="subject">Asunto de la Reunión</label>
+          <input type="text" id="subject" class="form-input" placeholder="Ej. Seminario de Investigación" required>
+        </div>
+
+        <!-- Fecha, Hora y Duración en 3 columnas -->
+        <div class="form-grid-3">
+          <div class="form-group">
+            <label class="form-label" for="date">Fecha</label>
+            <input type="date" id="date" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="start_time">Hora</label>
+            <input type="time" id="start_time" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="duration">Duración</label>
+            <select id="duration" class="form-select" required>
+              <option value="" disabled selected>Seleccionar</option>
+              <option value="30">30 min</option>
+              <option value="60">1 hora</option>
+              <option value="90">1.5 horas</option>
+              <option value="120">2 horas</option>
+              <option value="180">3 horas</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="attendees">Asistentes</label>
+          <input type="number" id="attendees" class="form-input" min="1" max="40" placeholder="Número de personas" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Equipo Necesario</label>
+          <div class="checkbox-group">
+            <label class="form-checkbox">
+              <input type="checkbox" name="equipment" value="screen"> Pantalla
+            </label>
+            <label class="form-checkbox">
+              <input type="checkbox" name="equipment" value="vc_system" checked> Videoconferencia
+            </label>
+            <label class="form-checkbox">
+              <input type="checkbox" name="equipment" value="mics"> Micrófonos
+            </label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-submit">Apartar Sala</button>
+      </form>
+    </section>
+
+  </main>
+
+</body>
+</html>
